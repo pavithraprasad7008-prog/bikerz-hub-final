@@ -1,0 +1,6 @@
+{
+  "name": "Bikerz Hub",
+  "description": "Premium motorcycle showroom and service booking platform featuring Customer & Admin modes, high-end gallery, dynamic order tracking, and interactive scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
